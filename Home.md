@@ -3,7 +3,7 @@
 ## _Information and materials will be organized here._
 
 ## Basics:
-[Install nano](https://github.com/capprogram/2021bootcamp/blob/master/install-nano.md)
+[Install nano](https://github.com/capprogram/2021bootcamp/blob/master/install-nano.md)     
 [Git prep](https://github.com/capprogram/2021bootcamp/blob/master/git-prep.md)
 
 ## Plain-Text Editing: 
