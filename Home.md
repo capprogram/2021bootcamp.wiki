@@ -14,3 +14,9 @@ Emacs is comparable to nano as just a code editor, but it may be more useful to 
 
 ## Version Control:
 [Git and GitHub tutorial](https://github.com/capprogram/2021bootcamp/blob/master/git-tutorial/00-contents.md)
+
+
+
+## Python:
+[Anaconda installation and basic data analysis](https://github.com/capprogram/2021bootcamp/blob/master/basic_data_analysis_tutorial/python-data-analysis.md)
+
