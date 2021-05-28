@@ -20,7 +20,7 @@ Emacs is comparable to nano as just a code editor, but it may be more useful to 
 ## Python:
 * [Anaconda installation and basic data analysis](https://github.com/capprogram/2021bootcamp/blob/master/basic_data_analysis_tutorial/python-data-analysis.md)
 * [Programming tutorial](https://github.com/capprogram/2021bootcamp/blob/master/programmingtutorial/python-tutorial.md)
-* Bullet for textbook stuff if we can find it. 
+* Placeholder bullet for textbook stuff if we can find it. 
 * Learn how to debug and speed up code within this [google colab tutorial](https://github.com/capprogram/2021bootcamp/tree/master/bestpractices). The pdb package isn't necessary for such a short code, but try it anyway to see how it works. When you think you've found everything, discuss with a partner and/or the instructor. 
 * [Optional Jupyter Notebook Tutorial](https://github.com/capprogram/2021bootcamp/tree/master/explorejupyternotebooks) - An alternative to Spyder
 * [Optional Pandas Tutorial](https://github.com/capprogram/2021bootcamp/tree/master/pandastutorial)
