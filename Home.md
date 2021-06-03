@@ -10,7 +10,7 @@
 [vi tutorial](https://github.com/capprogram/2021bootcamp/blob/master/vi.md)     
 Even if you prefer nano or emacs or another programming editor, you should learn the basics of vi, because you may sometimes find yourself inadvertently dumped into vi when using git or linux. Note that vi is installed by default for Linux/Mac and comes with Git Bash for Windows (see "Git prep" above under Basics).   
 [optional: emacs installation](https://www.gnu.org/software/emacs/download.html)     
-Emacs is comparable to nano as just a code editor, but it may be more useful to you down the line -- it has many powerful features after decades of development from the Gnu community. Optionally install emacs for Windows or Mac and run the built-in tutorial in the emacs help menu. (FWIW, your instructor uses emacs.)
+Emacs is comparable to nano as just a code editor, but it may be more useful to you down the line -- it has many powerful features after decades of development from the Gnu community. Optionally install emacs for Windows (go into the directory with the latest version and download the appropriate installer) or Mac and run the built-in tutorial in the emacs help menu. (FWIW, your instructor uses emacs.)
 
 ## Version Control:
 [Git and GitHub tutorial](https://github.com/capprogram/2021bootcamp/blob/master/git-tutorial/00-contents.md)
