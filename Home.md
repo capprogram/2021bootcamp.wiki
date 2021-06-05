@@ -15,16 +15,31 @@ Emacs is comparable to nano as just a code editor, but it may be more useful to 
 ## Version Control:
 [Git and GitHub tutorial](https://github.com/capprogram/2021bootcamp/blob/master/git-tutorial/00-contents.md)
 
-
-
 ## Python:
 * [Anaconda installation and basic data analysis](https://github.com/capprogram/2021bootcamp/blob/master/basic_data_analysis_tutorial/python-data-analysis.md)
 * [Programming tutorial](https://github.com/capprogram/2021bootcamp/blob/master/programmingtutorial/python-tutorial.md)
 * [Jupyter Notebook Tutorial](https://github.com/capprogram/2021bootcamp/tree/master/explorejupyternotebooks)
 * Follow along with [these notes on vector math, broadcasting, and vectorizing your code](https://github.com/capprogram/2021bootcamp/tree/master/vectormath)
 * Learn how to debug and speed up code within this [tutorial](https://github.com/capprogram/2021bootcamp/tree/master/bestpractices). The pdb package isn't necessary for such a short code, but try it anyway to see how it works. When you think you've found everything, discuss with a partner and/or the instructor. 
-
 * [Optional Pandas Tutorial](https://github.com/capprogram/2021bootcamp/tree/master/pandastutorial)
+
+## Basic Statistics:
+### Laws of Probability, Probability Distributions, Random Sampling, Uncertainties, and Confidence Intervals
+* For background, look at these [slides on basic statistics](https://github.com/capprogram/2021bootcamp/blob/master/BasicStatsI.pdf)     
+* Complete this [Monte Carlo Methods tutorial](https://github.com/capprogram/2021bootcamp/blob/master/montecarlomethods/README.md), including examples involving confidence intervals, determining areas, and inverse transform sampling   
+### Hypothesis Tests
+* Complete this [Tutorial on Hypothesis Tests for Correlations and Distributions](https://github.com/capprogram/2021bootcamp/blob/master/hypothesistests/README.md) including an introduction to Kernel Density Estimation (KDE) as an alternative to histograms
+### Fitting Models    
+This is a complicated topic (!) and we'll take it one step at a time. Most people are vaguely familiar with frequentist methods for fitting functions to data, but haven't really thought deeply about them. We'll dig into frequentist methods first and come back to Bayesian methods later.    
+* Review these [slides on chi-squared values and maximum likelihood fitting](https://github.com/capprogram/2021bootcamp/blob/master/MaximumLikelihoodBasics.pdf)
+* Complete this [Tutorial on Interpreting Chi-Squared](https://github.com/capprogram/2021bootcamp/blob/master/interpchi2/README.md), in which you will generate and fit fake data using the parameter-free function y=1/x
+* Complete this [Tutorial on Parameter Estimation by Maximum Likelihood Model Fitting](https://github.com/capprogram/2021bootcamp/blob/master/fitting-basic/README.md), in which you will generate and fit fake data using the function y = slope*x + intercept.
+* This [Tutorial on Bayesian Parameter Estimation](https://github.com/capprogram/2017bootcamp-general/blob/master/bayesian_paramfitting_tutorial.md) is a sequel to the frequentist tutorial above.
+### Bootstrapping    
+* Complete this [Tutorial on Bootstrapping](https://github.com/capprogram/2021bootcamp/blob/master/bootstrapping/README.md)
+* Repeated bootstrapping can get computationally demanding -- optionally take a look at this [Un-Tutorial on Multiprocessing](https://github.com/capprogram/2017bootcamp-general/blob/master/multiprocessing.md) explores how to speed up such an embarrassingly parallel computing task [Warning: not updated from 2017, may contain Python 2.7 code.]  
+### Model Selection
+* Complete this [Frequentist & Bayesian Model Selection Tutorial](https://github.com/capprogram/2017bootcamp-general/blob/master/modelselection/README.md) to learn how to decide between a first-order or second-order polynomial fit in a dicey case
 
 
 ## Machine Learning:
