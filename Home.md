@@ -21,7 +21,7 @@ Emacs is comparable to nano as just a code editor, but it may be more useful to 
 * This [Jupyter Notebook Tutorial](https://github.com/capprogram/2021bootcamp/tree/master/explorejupyternotebooks) provides a simple introduction to a convenient form of combined code, notes, and plots we will be using in several other Boot Camp tutorials.
 * Follow along with [these notes on vector math, broadcasting, and vectorizing your code](https://github.com/capprogram/2021bootcamp/tree/master/vectormath)
 * Complete this [Best Practices Tutorial](https://github.com/capprogram/2021bootcamp/tree/master/bestpractices) to learn how to debug, speed up, and otherwise optimize code -- NOTE: this tutorial is best done in consultation with other Boot Campers and Boot Camp instructors.
-* [Optional Pandas Tutorial](https://github.com/capprogram/2021bootcamp/tree/master/pandastutorial)
+* Optionally complete this [Tutorial on Pandas](https://github.com/capprogram/2021bootcamp/tree/master/pandastutorial), a powerful data analysis and manipulation package
 
 ## Basic Statistics:
 ### Laws of Probability, Probability Distributions, Random Sampling, Uncertainties, and Confidence Intervals
