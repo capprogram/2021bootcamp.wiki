@@ -16,12 +16,12 @@ Emacs is comparable to nano as just a code editor, but it may be more useful to 
 [Git and GitHub tutorial](https://github.com/capprogram/2021bootcamp/blob/master/git-tutorial/00-contents.md) -- NOTE: this tutorial is best done with a partner.
 
 ## Python:
-* Start by [installing Anaconda Python 3](https://github.com/capprogram/2021bootcamp/blob/master/basic_data_analysis_tutorial/python-data-analysis.md) and (as appropriate to your level) learning about [basic data analysis with Python](https://github.com/capprogram/2021bootcamp/blob/master/basic_data_analysis_tutorial/python-data-analysis.md).
+* Visit this [Python Basic Data Analysis Tutorial](https://github.com/capprogram/2021bootcamp/blob/master/basic_data_analysis_tutorial/python-data-analysis.md) for instructions on installing Anaconda Python 3 [REQUIRED] and getting started on Python data analysis [as appropriate to your level]
 * As appropriate to your level, complete the [Python programming tutorial at learnpython.org](http://www.learnpython.org) using these [companion notes](https://github.com/capprogram/2021bootcamp/blob/master/programmingtutorial/CompanionDocLearnPython.pdf). Only do the tutorial sections indicated in the notes.
-* This [Jupyter Notebook Tutorial](https://github.com/capprogram/2021bootcamp/tree/master/explorejupyternotebooks) provides a simple introduction to a convenient form of combined code, notes, and plots we will be using in several other Boot Camp tutorials.
-* Follow along with [these notes on vector math, broadcasting, and vectorizing your code](https://github.com/capprogram/2021bootcamp/tree/master/vectormath)
-* Complete this [Best Practices Tutorial](https://github.com/capprogram/2021bootcamp/tree/master/bestpractices) to learn how to debug, speed up, and otherwise optimize code -- NOTE: this tutorial is best done in consultation with other Boot Campers and Boot Camp instructors.
-* Optionally complete this [Tutorial on Pandas](https://github.com/capprogram/2021bootcamp/tree/master/pandastutorial), a powerful data analysis and manipulation package
+* As appropriate to your level, complete this [Jupyter Notebook Tutorial](https://github.com/capprogram/2021bootcamp/tree/master/explorejupyternotebooks/README.md) to get a simple introduction to Jupyter notebooks, which we will be using in several Boot Camp tutorials
+* Follow along with [these notes on vector math, broadcasting, and vectorizing your code](https://github.com/capprogram/2021bootcamp/tree/master/vectormath/README.md)
+* Complete this [Best Practices Tutorial](https://github.com/capprogram/2021bootcamp/tree/master/bestpractices/README.md) to learn how to debug, speed up, and otherwise optimize code -- NOTE: this tutorial is best done in consultation with other Boot Campers and Boot Camp instructors.
+* Optionally complete this [Tutorial on Pandas](https://github.com/capprogram/2021bootcamp/tree/master/pandastutorial/README.md), a powerful data analysis and manipulation package
 
 ## Basic Statistics:
 ### Laws of Probability, Probability Distributions, Random Sampling, Uncertainties, and Confidence Intervals
