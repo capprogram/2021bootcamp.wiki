@@ -42,5 +42,6 @@ This is a complicated topic (!) and we'll take it one step at a time. Most peopl
 * Complete this [Frequentist & Bayesian Model Selection Tutorial](https://github.com/capprogram/2017bootcamp-general/blob/master/modelselection/README.md) to learn how to decide between a first-order or second-order polynomial fit in a dicey case
 
 
-## Machine Learning:
+## Advanced Topics:
+###Machine Learning
 [A tutorial on Convolutional Neural Networks (CNNs)](https://github.com/capprogram/2021bootcamp/tree/master/CNN)
