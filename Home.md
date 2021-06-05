@@ -17,7 +17,7 @@ Emacs is comparable to nano as just a code editor, but it may be more useful to 
 
 ## Python:
 * Visit this [Python Basic Data Analysis Tutorial](https://github.com/capprogram/2021bootcamp/blob/master/basic_data_analysis_tutorial/python-data-analysis.md) for instructions on installing Anaconda Python 3 [REQUIRED] and getting started on Python data analysis [as appropriate to your level]
-* As appropriate to your level, complete the [Python programming tutorial at learnpython.org](http://www.learnpython.org) using these [companion notes](https://github.com/capprogram/2021bootcamp/blob/master/programmingtutorial/CompanionDocLearnPython.pdf). Only do the tutorial sections indicated in the notes.
+* As appropriate to your level, complete the [Python programming tutorial at learnpython.org](http://www.learnpython.org) using these [companion notes](https://github.com/capprogram/2021bootcamp/blob/master/programmingtutorial/README.md). Only do the tutorial sections indicated in the notes.
 * As appropriate to your level, complete this [Jupyter Notebook Tutorial](https://github.com/capprogram/2021bootcamp/tree/master/explorejupyternotebooks/README.md) to get a simple introduction to Jupyter notebooks, which we will be using in several Boot Camp tutorials
 * Follow along with [these notes on vector math, broadcasting, and vectorizing your code](https://github.com/capprogram/2021bootcamp/tree/master/vectormath/README.md)
 * Complete this [Best Practices Tutorial](https://github.com/capprogram/2021bootcamp/tree/master/bestpractices/README.md) to learn how to debug, speed up, and otherwise optimize code -- NOTE: this tutorial is best done in consultation with other Boot Campers and Boot Camp instructors.
