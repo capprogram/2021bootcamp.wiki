@@ -46,4 +46,11 @@ This is a complicated topic (!) and we'll take it one step at a time.
 
 ## Advanced Topics:
 ### Machine Learning
-* If you are interested, check out this tutorial on [Convolutional Neural Networks (CNNs)](https://github.com/capprogram/2021bootcamp/tree/master/CNN)
+* If you are interested, check out this tutorial on [Convolutional Neural Networks (CNNs)](https://github.com/capprogram/2021bootcamp/tree/master/CNN).
+* Check out [this tutorial](https://github.com/capprogram/2021bootcamp/tree/master/randomforest) on a powerful classification algorithm called random forest. 
+
+### Samplers
+* Here is [a tutorial](https://github.com/capprogram/2021bootcamp/tree/master/samplers) on different types of samplers (including MCMC samplers) that you can use in Python. 
+
+### Visualization
+* While this bootcamp mainly used matplotlib to create plots, check out [this link](https://towardsdatascience.com/top-6-python-libraries-for-visualization-which-one-to-use-fe43381cd658) that compares the Pros and Cons of various plotting packages that can be used to make plots in Python.
