@@ -46,4 +46,4 @@ This is a complicated topic (!) and we'll take it one step at a time.
 
 ## Advanced Topics:
 ### Machine Learning
-[A tutorial on Convolutional Neural Networks (CNNs)](https://github.com/capprogram/2021bootcamp/tree/master/CNN)
+* If you are interested, check out this tutorial on [Convolutional Neural Networks (CNNs)](https://github.com/capprogram/2021bootcamp/tree/master/CNN)
