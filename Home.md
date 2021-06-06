@@ -24,23 +24,26 @@ Emacs is comparable to nano as just a code editor, but it may be more useful to 
 * Optionally complete this [Tutorial on Pandas](https://github.com/capprogram/2021bootcamp/tree/master/pandastutorial/README.md), a powerful data analysis and manipulation package
 
 ## Basic Statistics:
+
 ### Laws of Probability, Probability Distributions, Random Sampling, Uncertainties, and Confidence Intervals
 * For background, look at these [slides on basic statistics](https://github.com/capprogram/2021bootcamp/blob/master/BasicStatsI.pdf)     
 * Complete this [Monte Carlo Methods tutorial](https://github.com/capprogram/2021bootcamp/blob/master/montecarlomethods/README.md), including examples involving confidence intervals, determining areas, and inverse transform sampling   
+
 ### Hypothesis Tests
 * Complete this [Tutorial on Hypothesis Tests for Correlations and Distributions](https://github.com/capprogram/2021bootcamp/blob/master/hypothesistests/README.md) including an introduction to Kernel Density Estimation (KDE) as an alternative to histograms
+
 ### Fitting Models    
-This is a complicated topic (!) and we'll take it one step at a time. Most people are vaguely familiar with frequentist methods for fitting functions to data, but haven't really thought deeply about them. We'll dig into frequentist methods first and come back to Bayesian methods later.    
-* Review these [slides on chi-squared values and maximum likelihood fitting](https://github.com/capprogram/2021bootcamp/blob/master/MaximumLikelihoodBasics.pdf)
-* Complete this [Tutorial on Interpreting Chi-Squared](https://github.com/capprogram/2021bootcamp/blob/master/interpchi2/README.md), in which you will generate and fit fake data using the parameter-free function y=1/x
-* Complete this [Tutorial on Parameter Estimation by Maximum Likelihood Model Fitting](https://github.com/capprogram/2021bootcamp/blob/master/fitting-basic/README.md), in which you will generate and fit fake data using the function y = slope*x + intercept.
-* This [Tutorial on Bayesian Parameter Estimation](https://github.com/capprogram/2017bootcamp-general/blob/master/bayesian_paramfitting_tutorial.md) is a sequel to the frequentist tutorial above.
+This is a complicated topic (!) and we'll take it one step at a time.
+* Study these [slides](https://github.com/capprogram/2021bootcamp/blob/master/BasicStatsIII.pdf) for a broad overview of the three topics in the tutorials.
+* For a deeper understanding, first complete this [Tutorial on Interpreting Chi-Squared](https://github.com/capprogram/2021bootcamp/blob/master/interpchi2/README.md), in which you will generate and fit fake data using the parameter-free function y=1/x
+* Next complete this [Tutorial on Parameter Estimation by Maximum Likelihood Model Fitting](https://github.com/capprogram/2021bootcamp/blob/master/fitting-basic/README.md), in which you will generate and fit fake data using the function y = slope*x + intercept
+* Next complete this [Tutorial on Bayesian Parameter Estimation](https://github.com/capprogram/2017bootcamp-general/blob/master/bayesian_paramfitting_tutorial.md), which serves as a counterpoint to the frequentist tutorial above
+* Finally, complete this [Frequentist & Bayesian Model Selection Tutorial](https://github.com/capprogram/2021bootcamp/blob/master/modelselection/README.md) to go through an example of how to decide between two different models (in this case, first and second order polynomials) in the frequentist and Bayesian paradigms
+
 ### Bootstrapping    
 * Complete this [Tutorial on Bootstrapping](https://github.com/capprogram/2021bootcamp/blob/master/bootstrapping/README.md)
 * Repeated bootstrapping can get computationally demanding -- optionally take a look at this [Un-Tutorial on Multiprocessing](https://github.com/capprogram/2017bootcamp-general/blob/master/multiprocessing.md) explores how to speed up such an embarrassingly parallel computing task [Warning: not updated from 2017, may contain Python 2.7 code.]  
 ### Model Selection
-* Complete this [Frequentist & Bayesian Model Selection Tutorial](https://github.com/capprogram/2021bootcamp/blob/master/modelselection/README.md) to learn how to decide between a first-order or second-order polynomial fit in a dicey case
-
 
 ## Advanced Topics:
 ###Machine Learning
