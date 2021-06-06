@@ -39,7 +39,7 @@ This is a complicated topic (!) and we'll take it one step at a time. Most peopl
 * Complete this [Tutorial on Bootstrapping](https://github.com/capprogram/2021bootcamp/blob/master/bootstrapping/README.md)
 * Repeated bootstrapping can get computationally demanding -- optionally take a look at this [Un-Tutorial on Multiprocessing](https://github.com/capprogram/2017bootcamp-general/blob/master/multiprocessing.md) explores how to speed up such an embarrassingly parallel computing task [Warning: not updated from 2017, may contain Python 2.7 code.]  
 ### Model Selection
-* Complete this [Frequentist & Bayesian Model Selection Tutorial](https://github.com/capprogram/2017bootcamp-general/blob/master/modelselection/README.md) to learn how to decide between a first-order or second-order polynomial fit in a dicey case
+* Complete this [Frequentist & Bayesian Model Selection Tutorial](https://github.com/capprogram/2021bootcamp/blob/master/modelselection/README.md) to learn how to decide between a first-order or second-order polynomial fit in a dicey case
 
 
 ## Advanced Topics:
