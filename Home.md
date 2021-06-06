@@ -43,7 +43,6 @@ This is a complicated topic (!) and we'll take it one step at a time.
 ### Bootstrapping    
 * Complete this [Tutorial on Bootstrapping](https://github.com/capprogram/2021bootcamp/blob/master/bootstrapping/README.md)
 * Repeated bootstrapping can get computationally demanding -- optionally take a look at this [Un-Tutorial on Multiprocessing](https://github.com/capprogram/2017bootcamp-general/blob/master/multiprocessing.md) explores how to speed up such an embarrassingly parallel computing task [Warning: not updated from 2017, may contain Python 2.7 code.]  
-### Model Selection
 
 ## Advanced Topics:
 ###Machine Learning
