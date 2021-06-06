@@ -37,7 +37,7 @@ This is a complicated topic (!) and we'll take it one step at a time.
 * Study these [slides](https://github.com/capprogram/2021bootcamp/blob/master/BasicStatsIII.pdf) for a broad overview of the three topics in the tutorials.
 * For a deeper understanding, first complete this [Tutorial on Interpreting Chi-Squared](https://github.com/capprogram/2021bootcamp/blob/master/interpchi2/README.md), in which you will generate and fit fake data using the parameter-free function y=1/x
 * Next complete this [Tutorial on Frequentist Parameter Estimation (a.k.a., Parameter Estimation by Maximum Likelihood Model Fitting)](https://github.com/capprogram/2021bootcamp/blob/master/fitting-basic/README.md), in which you will generate and fit fake data using the function y = slope*x + intercept
-* Next complete this [Tutorial on Bayesian Parameter Estimation](https://github.com/capprogram/2017bootcamp-general/blob/master/bayesian_paramfitting_tutorial.md), which serves as a counterpoint to the frequentist tutorial above
+* Next complete this [Tutorial on Bayesian Parameter Estimation](https://github.com/capprogram/2021bootcamp/blob/master/fitting-bayesian/README.md), which serves as a counterpoint to the frequentist tutorial above
 * Finally, complete this [Frequentist & Bayesian Model Selection Tutorial](https://github.com/capprogram/2021bootcamp/blob/master/modelselection/README.md) to go through an example of how to decide between two different models (in this case, first and second order polynomials) in the frequentist and Bayesian paradigms
 
 ### Bootstrapping    
