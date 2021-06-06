@@ -45,5 +45,5 @@ This is a complicated topic (!) and we'll take it one step at a time.
 * Repeated bootstrapping can get computationally demanding -- optionally take a look at this [Un-Tutorial on Multiprocessing](https://github.com/capprogram/2017bootcamp-general/blob/master/multiprocessing.md) explores how to speed up such an embarrassingly parallel computing task [Warning: not updated from 2017, may contain Python 2.7 code.]  
 
 ## Advanced Topics:
-###Machine Learning
+### Machine Learning
 [A tutorial on Convolutional Neural Networks (CNNs)](https://github.com/capprogram/2021bootcamp/tree/master/CNN)
